@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Erameh Victor | Next-Gen Production & DevOps Engineer</title>
+    <title>Victor Aloaye Erameh | Software Development, AI & Research</title>
     <!-- Google Fonts: Montserrat (bold) and Inter (body) -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet">
     <!-- Font Awesome for Icons -->
@@ -1139,6 +1139,24 @@ body::before {
                 gap: 0.8rem;
             }
         }
+
+        .section-padding.is-visible { opacity: 1 !important; transform: translateY(0) !important; }
+        .cv-panel { max-width: 920px; margin: 0 auto; padding: 2.5rem; border: 1px solid rgba(0,224,255,.25); border-radius: var(--border-radius-lg); background: rgba(255,255,255,.045); box-shadow: var(--shadow-md); }
+        .cv-panel h2 { font-family: 'Montserrat', sans-serif; color: var(--color-primary); font-size: 2rem; }
+        .cv-panel h3 { font-family: 'Montserrat', sans-serif; color: var(--color-primary); margin: 1.8rem 0 .6rem; }
+        .cv-panel p, .cv-panel li { color: var(--color-text-muted); margin-bottom: .6rem; }
+        .cv-panel ul { padding-left: 1.4rem; }
+        .cv-actions { display: flex; justify-content: center; margin-top: 2rem; }
+        @media print {
+            body { display: block; background: #fff !important; color: #111 !important; }
+            .navbar, .hero, .background-blob, .command-line-background, .command-line-overlay,
+            #about, #experience, #skills, #certifications, #projects, #contact, .footer, .cv-actions { display: none !important; }
+            #cv { display: block !important; padding: 0 !important; }
+            #cv .section-title { color: #111 !important; -webkit-text-fill-color: #111 !important; }
+            .cv-panel { border: 0; box-shadow: none; background: #fff; padding: 0; }
+            .cv-panel h2, .cv-panel h3 { color: #075b62 !important; }
+            .cv-panel p, .cv-panel li { color: #222 !important; }
+        }
     </style>
 </head>
 <body>
@@ -1157,6 +1175,7 @@ body::before {
                 <li><a href="#skills"><i class="fas fa-code"></i> Skills</a></li>
                 <li><a href="#certifications"><i class="fas fa-award"></i> Certifications</a></li>
                 <li><a href="#projects"><i class="fas fa-project-diagram"></i> Projects</a></li>
+                <li><a href="#cv"><i class="fas fa-file-alt"></i> CV</a></li>
                 <li><a href="#contact"><i class="fas fa-envelope"></i> Contact</a></li>
             </ul>
         </div>
@@ -1168,17 +1187,17 @@ body::before {
             <div class="hero-avatar">
                 <img src="img/vicji.jpeg" alt="Erameh Victor"> <!-- Placeholder Image, replace with your actual photo -->
             </div>
-            <h1>Hello, I'm <span>ERAMEH VICTOR</span></h1>
-            <h2>Next-Gen Production Engineer | DevOps & Cloud Specialist | AI Innovator</h2>
+            <h1>Hello, I'm <span>VICTOR ERAMEH</span></h1>
+            <h2>Software Developer | Master's Student in Modern Software Development</h2>
             <div class="typing-container">
                 <p class="typing-effect"></p>
             </div>
             <div class="hero-subtitle-meta">
-                <span><i class="fas fa-award"></i> AWS CLF-C02 Certified</span>
-                <span><i class="fas fa-map-marker-alt"></i> Abuja, Nigeria</span>
+                <span><i class="fas fa-graduation-cap"></i> Southern Federal University</span>
+                <span><i class="fas fa-map-marker-alt"></i> Russia</span>
             </div>
             <div class="cta-buttons">
-                <a href="#contact" class="btn btn-primary"><span><i class="fas fa-handshake"></i> Let's Connect</span></a>
+                <a href="#cv" class="btn btn-primary"><span><i class="fas fa-file-alt"></i> View My CV</span></a>
                 <a href="https://github.com/erameh6" target="_blank" class="btn btn-secondary"><span><i class="fab fa-github"></i> View GitHub</span></a>
             </div>
         </div>
@@ -1190,31 +1209,25 @@ body::before {
             <h2 class="section-title text-gradient">About Me</h2>
             <div class="about-grid">
                 <div class="about-text">
-                    <p>
-                        I am a forward-thinking Production Engineer with a deep-seated passion for transforming complex systems through **DevOps methodologies, cutting-edge Cloud Computing, and intelligent AI solutions.** Holding a Bachelor's degree in Production Engineering from the University of Benin, my background bridges robust traditional engineering principles with the agility and scalability of modern tech.
-                    </p>
-                    <p>
-                        My role as an Operational Specialist at Abuja Metropolitan Management Council involves optimizing infrastructure and leveraging engineering insights for municipal development. Concurrently, as a remote DevOps Engineer at LiveDigitalPro, I architect, automate, and streamline deployment pipelines, ensuring high availability and seamless scalability in cloud environments.
-                    </p>
-                    <p>
-                        Beyond core engineering, I actively explore fields like **3D printing, machine learning, and industrial automation.** My commitment extends to community initiatives, including active involvement with the Nigerian Red Cross Society, reflecting a holistic approach to problem-solving and impact. I thrive on continuous learning and applying innovative solutions to real-world challenges.
-                    </p>
+                    <p>I am a software developer and Master's student in Modern Software Development at Southern Federal University (SFedU), Russia. I hold a B.Eng. in Production Engineering from the University of Benin, Nigeria. Moving from engineering into software has shaped my interest in building practical systems and understanding the principles behind them.</p>
+                    <p>I am developing CoStudent, an AI-powered educational platform through EVA DYNAMO LTD. The app is available on the Google Play Store. Building it has brought me into contact with the practical challenges of conversational learning, multilingual AI, personalized explanations and the reliability of large language models.</p>
+                    <p>My current interests include natural language processing, trustworthy AI, machine learning, evidence-grounded information synthesis and modern software engineering. I am particularly interested in how language models can provide useful explanations without overstating what they know. I also volunteer with the Nigerian Red Cross Society.</p>
                 </div>
                 <div class="stats-container">
                     <div class="stat-card">
                         <i class="fas fa-chart-line stat-icon"></i>
-                        <div class="stat-number">5+</div>
-                        <div class="stat-label">Years Experience</div>
+                        <div class="stat-number">2021</div>
+                        <div class="stat-label">B.Eng. Graduate</div>
                     </div>
                     <div class="stat-card">
                         <i class="fas fa-cogs stat-icon"></i>
-                        <div class="stat-number">15+</div>
-                        <div class="stat-label">Technologies Mastered</div>
+                        <div class="stat-number">AI</div>
+                        <div class="stat-label">Product Development</div>
                     </div>
                     <div class="stat-card">
                         <i class="fas fa-globe-americas stat-icon"></i>
-                        <div class="stat-number aws-fix">AWS</div>
-                        <div class="stat-label">Certified</div>
+                        <div class="stat-number aws-fix">MSc</div>
+                        <div class="stat-label">Studies Ongoing</div>
                     </div>
                     <div class="stat-card">
                         <i class="fas fa-hands-helping stat-icon"></i>
@@ -1248,14 +1261,14 @@ body::before {
                 <div class="experience-card">
                     <div class="experience-header">
                         <div>
-                            <h3 class="experience-title">DevOps Engineer (Remote)</h3>
+                            <h3 class="experience-title">Web Developer & Content Editor</h3>
                             <p class="experience-company"><i class="fas fa-laptop-code"></i> LiveDigitalPro</p>
                             <p class="experience-duration"><i class="far fa-calendar-alt"></i> Jan 2020 - Present</p>
                         </div>
                         <span class="experience-type">Part-time</span>
                     </div>
                     <p class="experience-description">
-                        Led as Project Manager, orchestrating comprehensive training sessions for interns via interactive virtual conferences. Fostered robust cross-functional team collaboration, contributing to a 10% increase in project success rates. Consistently delivered constructive feedback and rigorous progress monitoring to ensure high-quality project outcomes.
+                        Worked on website development, digital content editing and the maintenance of online platforms, building practical experience with web technologies and digital communication.
                     </p>
                 </div>
 
@@ -1269,7 +1282,7 @@ body::before {
                         <span class="experience-type">Research</span>
                     </div>
                     <p class="experience-description">
-                        Conducted pivotal hands-on research within the engineering foundry shop, acquiring practical expertise in advanced casting processes. Executed detailed material analysis of diverse metals and alloys, while actively engaging in optimizing foundry operations for improved efficiency and product quality.
+                        Gained practical workshop exposure to foundry processes and engineering production methods as part of my undergraduate experience.
                     </p>
                 </div>
 
@@ -1283,7 +1296,7 @@ body::before {
                         <span class="experience-type">Internship</span>
                     </div>
                     <p class="experience-description">
-                        Actively participated in complex welding projects, encompassing structural fabrication, component repair, and precision welding. Proficiently utilized a wide array of tools and equipment, while concurrently researching advanced welding techniques and in-depth material properties.
+                        Completed an engineering workshop internship involving arc-welding activities and practical exposure to fabrication processes.
                     </p>
                 </div>
             </div>
@@ -1352,12 +1365,9 @@ body::before {
     <!-- Certifications Section -->
     <section id="certifications" class="section-padding">
         <div class="container">
-            <h2 class="section-title text-gradient">Certifications & Accolades</h2>
+            <h2 class="section-title text-gradient">Professional Development & Volunteering</h2>
             <div class="certifications-grid">
-                <div class="cert-card">
-                    <h3 class="cert-title"><i class="fas fa-certificate"></i> AWS Certified Cloud Practitioner (CLF-C02)</h3>
-                    <p class="cert-issuer">Amazon Web Services</p>
-                </div>
+
                 <div class="cert-card">
                     <h3 class="cert-title"><i class="fas fa-brain"></i> Deep Learning A-Z™</h3>
                     <p class="cert-issuer">Hands-On Artificial Neural Networks</p>
@@ -1367,8 +1377,8 @@ body::before {
                     <p class="cert-issuer">Hands-On Python & R In Data Science</p>
                 </div>
                 <div class="cert-card">
-                    <h3 class="cert-title"><i class="fas fa-medkit"></i> Certified First Aider</h3>
-                    <p class="cert-issuer">Nigerian Red Cross Society</p>
+                    <h3 class="cert-title"><i class="fas fa-medkit"></i> First Aid & CPR Volunteer</h3>
+                    <p class="cert-issuer">Nigerian Red Cross Society — 40+ volunteer hours</p>
                 </div>
             </div>
         </div>
@@ -1380,32 +1390,75 @@ body::before {
             <h2 class="section-title text-gradient">Key Projects & Initiatives</h2>
             <div class="projects-grid">
                 <div class="project-card">
-                    <div class="project-icon"><i class="fas fa-cloud-upload-alt"></i></div>
-                    <h3>Automated CI/CD Pipeline for Microservices</h3>
-                    <p>Designed and implemented a robust CI/CD pipeline using Jenkins, Docker, and Kubernetes for seamless deployment of microservices on AWS. Achieved 70% faster deployment cycles and enhanced application stability.</p>
-                    <div class="project-links">
-                        <a href="#" target="_blank"><i class="fas fa-link"></i> Learn More</a>
-                        <a href="https://github.com/erameh6" target="_blank"><i class="fab fa-github"></i> GitHub Repo</a>
-                    </div>
+                    <div class="project-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <h3>CoStudent — AI-Powered Learning Platform</h3>
+                    <p>Developing an AI-powered educational application through EVA DYNAMO LTD. The app is available on Google Play and explores conversational learning, AI-generated explanations and multilingual learning experiences.</p>
+                    <div class="project-links"><a href="https://play.google.com/store/apps/details?id=com.costudent.app" target="_blank" rel="noopener"><i class="fab fa-google-play"></i> Find on Google Play</a><a href="https://costudent.app" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> Website</a></div>
                 </div>
                 <div class="project-card">
-                    <div class="project-icon"><i class="fas fa-robot"></i></div>
-                    <h3>AI-Powered Predictive Maintenance System</h3>
-                    <p>Developed a machine learning model to predict equipment failures in industrial settings, leveraging TensorFlow. Integrated with IoT sensors to provide real-time alerts, reducing downtime by 20%.</p>
-                    <div class="project-links">
-                        <a href="#" target="_blank"><i class="fas fa-link"></i> Case Study</a>
-                        <a href="https://github.com/erameh6" target="_blank"><i class="fab fa-github"></i> GitHub Repo</a>
-                    </div>
+                    <div class="project-icon"><i class="fas fa-comments"></i></div>
+                    <h3>Machine-Learning Career Guidance Chatbot</h3>
+                    <p>A Python and PyQt5 chatbot project using the OpenAI GPT-3.5 Turbo API to explore conversational career guidance.</p>
+                    <div class="project-links"><a href="https://github.com/erameh6" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a></div>
                 </div>
                 <div class="project-card">
-                    <div class="project-icon"><i class="fas fa-print"></i></div>
-                    <h3>Advanced 3D Printing & Prototyping Initiative</h3>
-                    <p>Led a research project on optimizing additive manufacturing processes for complex geometries using Blender 3D for design and advanced material analysis for 3D printing, enhancing prototype accuracy and strength.</p>
-                    <div class="project-links">
-                        <a href="#" target="_blank"><i class="fas fa-link"></i> Project Details</a>
-                        <a href="https://github.com/erameh6" target="_blank"><i class="fab fa-github"></i> GitHub Repo</a>
-                    </div>
+                    <div class="project-icon"><i class="fas fa-image"></i></div>
+                    <h3>Text-to-Image Generation Application</h3>
+                    <p>Experimented with generative AI by building a Stable Diffusion-based text-to-image application using Hugging Face technologies.</p>
+                    <div class="project-links"><a href="https://github.com/erameh6" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a></div>
                 </div>
+                <div class="project-card">
+                    <div class="project-icon"><i class="fas fa-code-branch"></i></div>
+                    <h3>ML-Based CI/CD Failure Prediction</h3>
+                    <p>A research direction exploring machine-learning methods to predict and help optimize failures in continuous integration and continuous deployment pipelines.</p>
+                </div>
+                <div class="project-card">
+                    <div class="project-icon"><i class="fas fa-cube"></i></div>
+                    <h3>3D-Printed Engineering Project</h3>
+                    <p>Undergraduate Production Engineering project involving the design and fabrication of a board-game player figurine using 3D printing technology.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CV Section -->
+    <section id="cv" class="section-padding">
+        <div class="container">
+            <h2 class="section-title text-gradient">Curriculum Vitae</h2>
+            <div class="cv-panel">
+                <h2>Victor Aloaye Erameh</h2>
+                <p><strong>Software Developer | Master's Student in Modern Software Development | AI & Machine Learning</strong></p>
+                <p>Email: <a href="mailto:victorerameh025@gmail.com">victorerameh025@gmail.com</a> | Location: Russia</p>
+                <h3>Profile</h3>
+                <p>Production Engineering graduate and software developer currently pursuing a Master's degree in Modern Software Development at Southern Federal University. Interested in trustworthy AI, natural language processing, large language models, machine learning and software systems, with practical product-development experience in AI-powered education.</p>
+                <h3>Education</h3>
+                <p><strong>Master's studies, Modern Software Development — ongoing</strong><br>Southern Federal University (SFedU), Russia.</p>
+                <p><strong>Bachelor of Engineering (B.Eng.), Production Engineering — 2021</strong><br>University of Benin, Nigeria.</p>
+                <p>Undergraduate project: design and fabrication of a board-game player figurine using 3D printing technology.</p>
+                <h3>Experience</h3>
+                <p><strong>Founder / Product Developer — CoStudent, EVA DYNAMO LTD</strong><br>Developing an AI-powered educational application available on Google Play. Work includes product development around conversational learning, AI-generated explanations and multilingual features.</p>
+                <p><strong>Web Developer & Content Editor — LiveDigital Pro | 2020–Present</strong><br>Website development, digital content editing and online platform maintenance.</p>
+                <p><strong>Operations Assistant — Abuja Metropolitan Management Council | 2023–2024</strong><br>Operational and administrative support in a municipal management environment.</p>
+                <p><strong>Engineering Workshop Experience — University of Benin | 2018–2021</strong><br>Undergraduate workshop exposure, including foundry and arc-welding activities.</p>
+                <h3>Selected Projects & Research Interests</h3>
+                <ul>
+                    <li>CoStudent: AI-powered educational application available on Google Play.</li>
+                    <li>Python/PyQt5 career guidance chatbot using the OpenAI GPT-3.5 Turbo API.</li>
+                    <li>Stable Diffusion text-to-image application using Hugging Face technologies.</li>
+                    <li>Research direction: machine-learning-based prediction and optimization of CI/CD pipeline failures.</li>
+                    <li>Research interests: reliable information synthesis, reasoning, personalization and data-centric interpretability in language models.</li>
+                </ul>
+                <h3>Technical Skills</h3>
+                <p>Python, HTML, CSS, Git/GitHub, REST APIs, PyQt5, machine learning, deep learning, TensorFlow, PyTorch, Hugging Face, OpenAI API, Docker, Kubernetes, Jenkins, CI/CD, Linux, AWS, Prometheus/Grafana, AutoCAD, SolidWorks and Blender 3D.</p>
+                <h3>Professional Development</h3>
+                <p>Udemy coursework in Python, Deep Learning, Machine Learning, Ethical Hacking and UI/UX Design.</p>
+                <h3>Volunteering</h3>
+                <p>Nigerian Red Cross Society — first-aid and CPR volunteer; more than 40 hours of service.</p>
+                <h3>Languages</h3>
+                <p>English — IELTS Academic overall band 6.5 (January 2024); undergraduate and current Master's studies conducted in English. Russian — basic, currently learning.</p>
+            </div>
+            <div class="cv-actions">
+                <button class="btn btn-primary" type="button" onclick="window.print()"><span><i class="fas fa-print"></i> Print / Save CV</span></button>
             </div>
         </div>
     </section>
@@ -1416,14 +1469,14 @@ body::before {
             <h2 class="section-title text-gradient">Let's Connect</h2>
             <div class="contact-content">
                 <p>
-                    I am actively seeking opportunities for impactful collaborations, challenging projects, and roles where I can leverage my expertise in DevOps, Cloud Engineering, and AI. Feel free to reach out—I'm always excited to discuss innovative solutions!
+                    I welcome research conversations and collaborations in trustworthy AI, natural language processing, machine learning and software development.
                 </p>
                 <div class="contact-info">
                     <div class="contact-item">
                         <i class="fas fa-envelope"></i> <a href="mailto:victorerameh025@gmail.com">victorerameh025@gmail.com</a>
                     </div>
                     <div class="contact-item">
-                        <i class="fas fa-map-marker-alt"></i> Abuja, Nigeria
+                        <i class="fas fa-map-marker-alt"></i> Russia
                     </div>
                 </div>
                 <div class="social-links">
@@ -1444,7 +1497,7 @@ body::before {
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2025 Erameh Victor. Crafted with <i class="fas fa-heart" style="color: var(--color-accent);"></i> and precision.</p>
+            <p>&copy; 2026 Victor Aloaye Erameh. Crafted with <i class="fas fa-heart" style="color: var(--color-accent);"></i> and precision.</p>
         </div>
     </footer>
 
@@ -1501,11 +1554,11 @@ body::before {
         // Typing effect for Hero Section
         const typingElement = document.querySelector('.typing-effect');
         const phrases = [
-            "Optimizing infrastructure for peak performance.",
-            "Building scalable cloud solutions with AWS.",
-            "Automating deployments and streamlining workflows.",
-            "Leveraging AI for smarter engineering.",
-            "Innovating at the intersection of production and technology."
+            "Building AI-powered learning experiences with CoStudent.",
+            "Exploring trustworthy AI and language models.",
+            "Developing software and machine-learning projects.",
+            "Researching reliable information synthesis and reasoning.",
+            "Connecting engineering, software and artificial intelligence."
         ];
         let phraseIndex = 0;
         let charIndex = 0;
@@ -1562,11 +1615,6 @@ body::before {
             sectionObserver.observe(section);
         });
 
-        // Add a class for elements that should animate only when visible
-        .is-visible {
-            opacity: 1 !important;
-            transform: translateY(0) !important;
-        }
 
         // Specific animation for Experience Cards (staggered)
         const experienceCards = document.querySelectorAll('.experience-card');
